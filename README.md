@@ -1,8 +1,22 @@
 # 📊 Data Pilot
 
-Um painel interativo de análise de vendas desenvolvido em Python, com Streamlit, Pandas, Plotly e integração com inteligência artificial por meio da API OpenRouter.
+Um painel interativo de análise de vendas desenvolvido em Python, com Streamlit, Pandas, Plotly e integração com inteligência artificial por meio da API [OpenRouter](https://openrouter.ai/).
 
 O Data Pilot permite visualizar indicadores comerciais e conversar com os dados em linguagem natural. O usuário faz perguntas em português e o assistente consulta ferramentas executadas pelo Python para apresentar respostas baseadas nos dados.
+
+## 🖥️ Demonstração do projeto
+
+### Dashboard de vendas
+
+![Dashboard](prints/dashboard.png)
+
+### Assistente de IA
+
+![Assistente de IA](prints/assistente-ia.png)
+
+### Receita média por cliente
+
+![Receita média por cliente](prints/receita-media-cliente.png)
 
 ## 🚀 Funcionalidades
 
@@ -50,13 +64,13 @@ Essa métrica permite analisar a contribuição média de cada cliente para o fa
 
 ## 🛠️ Tecnologias utilizadas
 
-- Python
-- Pandas
-- Streamlit
-- Plotly
-- Requests
-- Python-dotenv
-- OpenRouter API
+- [Python](https://www.python.org/)
+- [Pandas](https://pandas.pydata.org/)
+- [Streamlit](https://streamlit.io/)
+- [Plotly](https://plotly.com/python/)
+- [Requests](https://requests.readthedocs.io/)
+- [Python-dotenv](https://pypi.org/project/python-dotenv/)
+- [OpenRouter API](https://openrouter.ai/)
 
 ## 📂 Dados utilizados
 
@@ -108,14 +122,16 @@ pip install -r requirements.txt
 
 ### 6. Configure a API
 
-Copie o arquivo `.env.example` para `.env` e informe sua chave da OpenRouter:
+Copie o arquivo `.env.example` para `.env` e informe sua chave da OpenRouter.
+
+Acesse [OpenRouter](https://openrouter.ai/) para obter sua chave de API.
+
+Configure o arquivo `.env` desta forma:
 
 ```env
 OPENROUTER_API_KEY=sua_chave_aqui
 OPENROUTER_MODEL=openrouter/free
 ```
-
-A chave pode ser obtida na plataforma OpenRouter.
 
 ### 7. Execute a aplicação
 
@@ -133,4 +149,8 @@ O `.gitignore` está configurado para ignorar esse arquivo e o ambiente virtual.
 
 ## 🎯 Objetivo
 
-Projeto desenvolvido como parte do desafio Data Pilot da DIO, com o objetivo de praticar análise de dados em Python, construção de dashboards e integração de inteligência artificial utilizando Function Calling.
+Projeto desenvolvido como parte do desafio Data Pilot da [DIO](https://www.dio.me/), com o objetivo de praticar análise de dados em Python, construção de dashboards e integração de inteligência artificial utilizando Function Calling.
+
+## 🔗 Repositório
+
+[Data Pilot — GitHub](https://github.com/camillyvitoria24/data-pilot)
