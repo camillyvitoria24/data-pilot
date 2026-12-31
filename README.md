@@ -77,7 +77,7 @@ git clone https://github.com/camillyvitoria24/data-pilot.git
 ### 2. Entre na pasta do projeto
 
 ```bash
-cd data_pilot
+cd data-pilot
 ```
 
 ### 3. Crie um ambiente virtual
