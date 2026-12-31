@@ -1,0 +1,11 @@
+order_id;customer_id;date;category;amount;status;revenue
+1001;C001;2026-01-05;Eletrônicos;1200,0;concluido;1200,0
+1002;C002;2026-01-08;Casa;250,0;concluido;250,0
+1003;C003;2026-01-12;Livros;80,0;cancelado;0,0
+1004;C001;2026-02-02;Casa;430,0;concluido;430,0
+1005;C004;2026-02-15;Eletrônicos;899,9;pendente;0,0
+1006;C005;2026-02-18;Livros;65,0;concluido;65,0
+1007;C002;2026-03-03;Eletrônicos;1500,0;concluido;1500,0
+1008;C006;2026-03-09;Casa;320,0;cancelado;0,0
+1009;C007;2026-03-20;Livros;110,0;concluido;110,0
+1010;C003;2026-04-01;Casa;275,0;concluido;275,0

@@ -1,0 +1,11 @@
+order_id,customer_id,date,category,amount,status
+1001,C001,2026-01-05,Eletrônicos,1200.00,concluido
+1002,C002,2026-01-08,Casa,250.00,concluido
+1003,C003,2026-01-12,Livros,80.00,cancelado
+1004,C001,2026-02-02,Casa,430.00,concluido
+1005,C004,2026-02-15,Eletrônicos,899.90,pendente
+1006,C005,2026-02-18,Livros,65.00,concluido
+1007,C002,2026-03-03,Eletrônicos,1500.00,concluido
+1008,C006,2026-03-09,Casa,320.00,cancelado
+1009,C007,2026-03-20,Livros,110.00,concluido
+1010,C003,2026-04-01,Casa,275.00,concluido
